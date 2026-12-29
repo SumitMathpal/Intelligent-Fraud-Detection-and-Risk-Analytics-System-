@@ -192,6 +192,7 @@ The prediction output includes:
 - [x] Single transaction prediction
 - [x] Batch transaction prediction
 - [x] Performance visualizations
+- [ ] sql Database
 - [ ] FastAPI backend integration
 - [ ] Next.js dashboard
 - [ ] End-to-end application deployment
